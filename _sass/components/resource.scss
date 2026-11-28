@@ -2,7 +2,11 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--sp-xxl);
-  margin-bottom: var(--sp-xxxxl);
+  margin-bottom: var(--sp-xxxxxl);
+
+  &:last-of-type {
+    margin-bottom: 0;
+  }
 
   @media (max-width: 1200px) {
     grid-template-columns: repeat(2, 1fr);
@@ -73,14 +77,14 @@
     }
 
     &__content {
-      padding: var(--sp-xxl);
+      padding: var(--sp-xxxl) var(--sp-xxl) var(--sp-xxl) var(--sp-xxl);
       flex-grow: 1;
       display: flex;
       flex-direction: column;
     }
 
     &__title {
-      margin-bottom: var(--sp-xl);
+      margin-bottom: var(--sp-xxl);
     }
 
     &__description {

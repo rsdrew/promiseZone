@@ -5,7 +5,7 @@
   background-repeat: no-repeat;
   background-size: cover;
   min-height: calc(100svh - 100px);
-  padding: 6rem 10vw;
+  padding: 4rem 10vw;
 
   &__opacity {
     position: absolute;
@@ -50,14 +50,26 @@
     }
 
     #cta-buttons-wrapper {
-      flex-grow: 0;
+
       display: flex;
-      flex-direction: row;
-      flex-wrap: nowrap;
+      flex-direction: column;
       gap: var(--sp-xxl);
 
-      @media (max-width: 700px) {
-        flex-direction: column;
+      &__top-row {
+        flex-grow: 0;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: var(--sp-xxl);
+
+        @media (max-width: 700px) {
+          flex-direction: column;
+        }
+      }
+      
+      &__bottom-row a {
+        width: 100%;
       }
     }
   }
