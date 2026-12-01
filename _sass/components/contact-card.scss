@@ -12,7 +12,7 @@
   flex-direction: column;
   border-radius: var(--border-radius);
   overflow: hidden;
-  background-color: var(--base-50);
+  background-color: var(--white);
   box-shadow: var(--shadow);
   flex-basis: 48%;
   max-width: 500px;
@@ -28,7 +28,7 @@
   }
 
   &__middle {
-    background: linear-gradient(to bottom, var(--brand) 50%, var(--base-50) 50%);
+    background: linear-gradient(to bottom, var(--brand) 50%, var(--white) 50%);
     display: flex;
     justify-content: center;
   }
@@ -40,7 +40,7 @@
     align-items: center;
     padding: var(--sp-xxl);
     padding-top: var(--sp-xl);
-    background-color: var(--base-50);
+    background-color: var(--white);
     flex-grow: 1;
 
     &__phone,

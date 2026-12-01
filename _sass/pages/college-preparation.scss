@@ -4,9 +4,9 @@
   max-width: 30rem;
 }
 
-.three-person-headshots-wrapper {
+.two-person-headshots-wrapper {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-xl);
   margin-bottom: var(--sp-xxxxl);
 

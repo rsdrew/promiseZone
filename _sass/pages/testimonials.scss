@@ -11,7 +11,7 @@
   flex-direction: column;
   border-radius: var(--border-radius);
   overflow: hidden;
-  background-color: var(--base-100);
+  background-color: var(--white);
   box-shadow: var(--shadow);
   flex-basis: 31%;
 
@@ -26,12 +26,12 @@
   &__top {
     padding: var(--sp-xxl);
     padding-bottom: var(--sp-xl);
-    background-color: var(--base-100);
+    background-color: var(--white);
     flex-grow: 1;
   }
 
   &__middle {
-    background: linear-gradient(to bottom, var(--base-100) 50%, var(--brand) 50%);
+    background: linear-gradient(to bottom, var(--white) 50%, var(--brand) 50%);
     display: flex;
     justify-content: center;
   }

@@ -40,18 +40,18 @@
   display: block;
   border-radius: var(--border-radius);
   box-shadow: var(--shadow);
-  max-width: 85ch;
+  max-width: min(85vw, 85ch);
 
   &__caption {
     margin-top: var(--sp-md);
-    max-width: 85ch;
+    max-width: min(85vw, 85ch);
   }
 }
 
 .mentor-program-cta {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
-  background-color: var(--base-50);
+  background-color: var(--white);
   border-radius: var(--border-radius);
   box-shadow: var(--shadow);
   padding: var(--sp-xxl);
