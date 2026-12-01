@@ -235,7 +235,7 @@
   padding: var(--sp-xxl);
   background-color: var(--white);
   border-radius: var(--border-radius);
-  max-width: 800px;
+  max-width: 500px;
   overflow: hidden;
   box-shadow: var(--shadow);
 
@@ -258,7 +258,6 @@
 
     &__text {
       line-height: 1.4;
-      margin-bottom: 0px !important;
     }
   }
 }
